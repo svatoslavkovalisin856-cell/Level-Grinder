@@ -1,7 +1,7 @@
 {
-	"geode": "5.0.0",
+	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2081"
+		"win": "*"
 	},
 	"id": "grinder.levelgrinder",
 	"name": "Level Grinder",
