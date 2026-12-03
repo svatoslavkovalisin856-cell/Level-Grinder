@@ -5,7 +5,7 @@
 	},
 	"id": "grinder.levelgrinder",
 	"name": "Level Grinder",
-	"version": "v1.0.0",
+	"version": "v1.0.1",
 	"developer": "grinder",
 	"description": "Автоматично проходить рівні зі списку сторінка за сторінкою.",
 	"settings": {
